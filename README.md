@@ -62,9 +62,10 @@ whatsapp-review-python/
 ### Backend
 
 1. Clone the repository:
-   ```bash
-   git clone <repo-url>
-   cd whatsapp-review-python/backend
+```bash
+git clone <repo-url>
+cd whatsapp-review-python/backend
+```
 
 2. Create and activate a virtual environment:
 
@@ -73,6 +74,7 @@ python -m venv venv
 venv\Scripts\activate  # Windows
 source venv/bin/activate  # Mac/Linux
 ```
+
 3. Install dependencies:
 
 ```
@@ -93,11 +95,13 @@ FLASK_PORT=3000
 ```
 CREATE DATABASE reviewsDB;
 ```
+
 6. Run the backend server:
 
 ```
 python app.py
 ```
+
 The server will run at http://127.0.0.1:3000.
 
 ### Frontend
@@ -106,20 +110,26 @@ The server will run at http://127.0.0.1:3000.
 ```
 cd ../frontend
 ```
+
 2. Install dependencies:
+   
 ```
 npm install
 ```
+
 3. Configure .env:
 
 ```
+PORT=3001
 REACT_APP_API_BASE=http://localhost:3000
 ```
+
 4. Start the React app:
 
 ```
 npm start
 ```
+
 The frontend will run at http://localhost:3001 (or another available port).
 
 ### Usage
@@ -182,6 +192,7 @@ FLASK_PORT=3000
 #### Frontend (.env)
 
 ```
+PORT=3001
 REACT_APP_API_BASE=http://localhost:3000
 ```
 ### Future Improvements
@@ -192,6 +203,7 @@ REACT_APP_API_BASE=http://localhost:3000
 - Deploy backend with Docker and frontend on Netlify/Vercel.
 
 - Add sentiment analysis on collected reviews.
+
 
 
 
